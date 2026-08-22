@@ -380,20 +380,5 @@ Health check endpoint reporting system status and whether GLiNER is enabled.
 
 ---
 
-## Running Tests
 
-Execute the automated test suite with pytest:
-
-```bash
-python -m pytest
-```
-
-To run individual test modules:
-
-```bash
-python -m pytest tests/test_matcher.py
-python -m pytest tests/test_api.py
-```
-
----
 
