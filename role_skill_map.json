@@ -1,0 +1,50 @@
+{
+  "ML Engineer": {
+    "technologies": ["Python", "TensorFlow", "PyTorch", "CNN", "Scikit-learn", "Pandas", "NumPy", "Docker"],
+    "skills": ["Machine Learning", "Deep Learning", "Data Science", "AI/ML"]
+  },
+  "Computer Vision Engineer": {
+    "technologies": ["Python", "CNN", "PyTorch", "TensorFlow", "OpenCV"],
+    "skills": ["Computer Vision", "Deep Learning", "AI/ML"]
+  },
+  "NLP Engineer": {
+    "technologies": ["Python", "Transformer", "PyTorch", "TensorFlow"],
+    "skills": ["Natural Language Processing", "Machine Learning", "Deep Learning"]
+  },
+  "Data Scientist": {
+    "technologies": ["Python", "SQL", "Pandas", "NumPy", "Scikit-learn"],
+    "skills": ["Data Analysis", "Data Science", "Machine Learning"]
+  },
+  "Backend Developer": {
+    "technologies": ["Python", "Java", "Node.js", "SQL", "MongoDB", "PostgreSQL", "Docker", "FastAPI", "Django", "Flask"],
+    "skills": ["Backend Development", "System Design", "Web Development"]
+  },
+  "Frontend Developer": {
+    "technologies": ["JavaScript", "TypeScript", "React", "HTML", "CSS"],
+    "skills": ["Frontend Development", "Web Development"]
+  },
+  "Full Stack Developer": {
+    "technologies": ["JavaScript", "React", "Node.js", "Python", "SQL", "MongoDB", "HTML", "CSS"],
+    "skills": ["Full Stack Development", "Web Development", "Backend Development", "Frontend Development"]
+  },
+  "DevOps Engineer": {
+    "technologies": ["Docker", "Kubernetes", "AWS", "Azure", "GCP", "Git", "Linux"],
+    "skills": ["DevOps", "Cloud Computing", "System Design"]
+  },
+  "Cloud Engineer": {
+    "technologies": ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "Linux"],
+    "skills": ["Cloud Computing", "DevOps"]
+  },
+  "Embedded Systems Engineer": {
+    "technologies": ["C++", "C", "ESP32", "Arduino", "Linux"],
+    "skills": ["Embedded Systems", "Operating Systems", "Networking"]
+  },
+  "Software Engineer (Systems)": {
+    "technologies": ["C++", "C", "Java", "Linux", "Git"],
+    "skills": ["Data Structures and Algorithms", "Operating Systems", "System Design", "Networking"]
+  },
+  "AI Research Engineer": {
+    "technologies": ["Python", "PyTorch", "TensorFlow", "Transformer", "CNN", "RNN", "LSTM"],
+    "skills": ["Reinforcement Learning", "Deep Learning", "Machine Learning", "AI/ML"]
+  }
+}
